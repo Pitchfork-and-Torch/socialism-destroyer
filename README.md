@@ -5,7 +5,7 @@
 A sourced claim-vs-counterclaim engine for individual liberty and free markets. Every entry steelmans the opposing argument first, then answers with government data, academic research, historical archives, and public-domain primaries. No slogans in place of evidence.
 
 [![Live](https://img.shields.io/badge/live-destroyer.jonbailey.xyz-02569B)](https://destroyer.jonbailey.xyz)
-[![App](https://img.shields.io/badge/app-2.9.0-1B4F72)](https://destroyer.jonbailey.xyz)
+[![App](https://img.shields.io/badge/app-2.9.1-1B4F72)](https://destroyer.jonbailey.xyz)
 [![KB](https://img.shields.io/badge/KB-3.20.0-117A65)](https://destroyer.jonbailey.xyz)
 [![Flutter](https://img.shields.io/badge/Dart-3.12+-02569B?logo=flutter)](https://flutter.dev)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

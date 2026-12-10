@@ -30,7 +30,8 @@ class _BasedInsightCardState extends State<BasedInsightCard> {
   @override
   void initState() {
     super.initState();
-    _index = widget.initialIndex.clamp(0, widget.insights.length - 1);
+    final last = widget.insights.length - 1;
+    _index = last < 0 ? 0 : widget.initialIndex.clamp(0, last);
     _pageController = PageController(initialPage: _index);
   }
 
@@ -81,7 +82,9 @@ class _BasedInsightCardState extends State<BasedInsightCard> {
               Expanded(
                 child: Text(
                   "Today's Insight",
-                  style: theme.textTheme.titleMedium?.copyWith(color: sd.accentGold),
+                  style: theme.textTheme.titleMedium?.copyWith(
+                    color: sd.accentGold,
+                  ),
                   overflow: TextOverflow.ellipsis,
                 ),
               ),
@@ -91,7 +94,8 @@ class _BasedInsightCardState extends State<BasedInsightCard> {
                   style: theme.textTheme.labelSmall,
                 ),
               ExportMenuButton(
-                onShare: () => ShareActions.shareInsight(widget.insights[_index]),
+                onShare: () =>
+                    ShareActions.shareInsight(widget.insights[_index]),
               ),
             ],
           ),
@@ -178,9 +182,7 @@ class _BasedInsightCardState extends State<BasedInsightCard> {
                   width: _index == i ? 18 : 6,
                   height: 6,
                   decoration: BoxDecoration(
-                    color: _index == i
-                        ? sd.accentGold
-                        : sd.borderSubtle,
+                    color: _index == i ? sd.accentGold : sd.borderSubtle,
                     borderRadius: BorderRadius.circular(3),
                   ),
                 ),

@@ -7,7 +7,7 @@
  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
  <meta name="color-scheme" content="dark">
- <meta name="description" content="Pro-America Liberty Argument Engine (app 2.9.0, KB 3.20.0): steelman socialist claims first, then rebut with Census, BLS, CBO, World Bank, and academic sources. 225 unique curated claims, 11 topic families, 120 public-domain full texts. Local search. No account required.">
+ <meta name="description" content="Pro-America Liberty Argument Engine (app 2.9.1, KB 3.20.0): steelman socialist claims first, then rebut with Census, BLS, CBO, World Bank, and academic sources. 225 unique curated claims, 11 topic families, 120 public-domain full texts. Local search. No account required.">
  <meta name="keywords" content="socialism debate, liberty arguments, free markets, argument crusher, debate simulator, rent control evidence, minimum wage CBO, Nordic model myth, labor theory of value, Bohm-Bawerk, Bastiat The Law, wealth tax, greedflation, degrowth, AI socialism, public domain library, steelman">
  <meta name="application-name" content="Socialism Destroyer">
  <meta name="author" content="Pitchfork-and-Torch / Jon Bailey">
@@ -30,7 +30,7 @@
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://destroyer.jonbailey.xyz/">
  <meta property="og:title" content="Socialism Destroyer - Liberty Argument Engine">
- <meta property="og:description" content="Steelman first, then sourced rebuttals. Argument Crusher, Battle Brief, Hearing Brief, Battle Card, Debate Simulator. 225 unique claims, 120 public-domain texts. App 2.9.0, KB 3.20.0. Free, no account.">
+ <meta property="og:description" content="Steelman first, then sourced rebuttals. Argument Crusher, Battle Brief, Hearing Brief, Battle Card, Debate Simulator. 225 unique claims, 120 public-domain texts. App 2.9.1, KB 3.20.0. Free, no account.">
  <meta property="og:locale" content="en_US">
  <meta property="og:image" content="https://destroyer.jonbailey.xyz/og.jpg?v=3.20.0">
  <meta property="og:image:secure_url" content="https://destroyer.jonbailey.xyz/og.jpg?v=3.20.0">
@@ -39,7 +39,7 @@
  <meta property="og:image:height" content="630">
  <meta property="og:image:alt" content="Socialism Destroyer - torch and laurel logo on navy: The Pro-America Liberty Argument Engine">
  <meta property="og:site_name" content="Socialism Destroyer">
- <meta property="og:updated_time" content="2026-09-22T12:00:00Z">
+ <meta property="og:updated_time" content="2026-12-10T00:00:00Z">
 
  <!-- Twitter / X -->
  <meta name="twitter:card" content="summary_large_image">
@@ -48,7 +48,7 @@
  <meta name="twitter:domain" content="destroyer.jonbailey.xyz">
  <meta name="twitter:url" content="https://destroyer.jonbailey.xyz/">
  <meta name="twitter:title" content="Socialism Destroyer - Liberty Argument Engine">
- <meta name="twitter:description" content="Steelman first. Local search over 225 unique claims and 120 public-domain texts. Government and academic sources. Free, no account. App 2.9.0, KB 3.20.0.">
+ <meta name="twitter:description" content="Steelman first. Local search over 225 unique claims and 120 public-domain texts. Government and academic sources. Free, no account. App 2.9.1, KB 3.20.0.">
  <meta name="twitter:image" content="https://destroyer.jonbailey.xyz/og.jpg?v=3.20.0">
  <meta name="twitter:image:alt" content="Socialism Destroyer - The Pro-America Liberty Argument Engine. Fully sourced. Built for truth.">
 
@@ -122,8 +122,8 @@
  "operatingSystem": "Web",
  "browserRequirements": "Requires JavaScript",
  "isAccessibleForFree": true,
- "softwareVersion": "2.9.0",
- "dateModified": "2026-09-26",
+ "softwareVersion": "2.9.1",
+ "dateModified": "2026-12-10",
  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
  "author": { "@id": "https://destroyer.jonbailey.xyz/#org" },
  "featureList": [
@@ -242,7 +242,7 @@
  "name": "What is the current knowledge base version?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Knowledge base KB 3.20.0 with 225 unique curated claims across 11 topic families and 120 bundled public-domain library texts, including high-intent wave10 Statute Desk (PRO Act, right-to-work, public banks, the debt ceiling, Bayh-Dole march-in, a digital dollar, inclusionary zoning, eviction bans) plus earlier contemporary waves. Ready post copies a steelman-first blurb and the claim link. App version 2.9.0. Manifest: https://destroyer.jonbailey.xyz/knowledge/data/v2/knowledge_manifest.json"
+ "text": "Knowledge base KB 3.20.0 with 225 unique curated claims across 11 topic families and 120 bundled public-domain library texts, including high-intent wave10 Statute Desk (PRO Act, right-to-work, public banks, the debt ceiling, Bayh-Dole march-in, a digital dollar, inclusionary zoning, eviction bans) plus earlier contemporary waves. Ready post copies a steelman-first blurb and the claim link. App version 2.9.1. Manifest: https://destroyer.jonbailey.xyz/knowledge/data/v2/knowledge_manifest.json"
  }
  },
  {
@@ -388,6 +388,33 @@
  color: #B8C2CE;
  }
  .loading a { color: #E8C96A; }
+ .loading a:focus-visible,
+ .seo-fallback a:focus-visible {
+ outline: 2px solid #E8C96A;
+ outline-offset: 2px;
+ }
+ .skip-link {
+ position: absolute;
+ left: 0.75rem;
+ top: 0.75rem;
+ z-index: 2147483001;
+ padding: 0.55rem 0.8rem;
+ background: #E8C96A;
+ color: #0A1628;
+ font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+ font-size: 0.95rem;
+ font-weight: 700;
+ line-height: 1.2;
+ text-decoration: none;
+ border-radius: 8px;
+ transform: translateY(-150%);
+ }
+ .skip-link:focus {
+ transform: none;
+ outline: 3px solid #ffffff;
+ outline-offset: 2px;
+ }
+ #content:focus { outline: none; }
  /* Crawlable SEO/AEO content for no-JS and answer engines that read raw HTML */
  .seo-fallback {
  max-width: 42rem;
@@ -424,8 +451,9 @@
  </style>
 </head>
 <body>
+ <a class="skip-link" href="#content">Skip to content</a>
  <!-- Fleet chrome: fixed X follow (survives Flutter shell) -->
- <a class="x-follow-fixed" href="https://x.com/suddenlyjon" target="_blank" rel="noopener noreferrer" title="Follow @suddenlyjon on X" aria-label="Follow @suddenlyjon on X">
+ <a class="x-follow-fixed" href="https://x.com/suddenlyjon" target="_blank" rel="noopener noreferrer" title="Follow @suddenlyjon on X" aria-label="Follow @suddenlyjon on X (opens in a new tab)">
   <span class="x-follow-mark" aria-hidden="true">
    <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="width:11px;height:11px;max-width:11px;max-height:11px" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
   </span>
@@ -455,6 +483,10 @@
   .x-follow-fixed:focus-visible {
    border-color: #E8C96A;
    color: #fff;
+  }
+  .x-follow-fixed:focus-visible {
+   outline: 2px solid #E8C96A;
+   outline-offset: 3px;
   }
   .x-follow-fixed .x-follow-mark {
    width: 24px;
@@ -495,7 +527,7 @@
  <noscript>
  <main class="seo-fallback">
  <h1>Socialism Destroyer - Liberty Argument Engine</h1>
- <p class="meta">Free educational debate tool - App 2.9.0 - KB 3.20.0 - 225 unique claims - 11 topic families - 120 public-domain full texts - No account</p>
+ <p class="meta">Free educational debate tool - App 2.9.1 - KB 3.20.0 - 225 unique claims - 11 topic families - 120 public-domain full texts - No account</p>
  <p>Steelman socialist and collectivist claims first, then rebut with Census, BLS, CBO, World Bank, academic, and primary-source evidence. Enable JavaScript for the full app (Argument Crusher, Debate Simulator, offline library reader). Notes and progress stay on this device.</p>
  <h2>Primary tools</h2>
  <ul>
@@ -537,6 +569,7 @@
  </main>
  </noscript>
 
+ <div id="content" tabindex="-1" aria-label="Main content"></div>
  <div class="loading" id="loading" role="status" aria-live="polite" aria-busy="true">
  <img src="icons/Icon-192.png" width="96" height="96" alt="Socialism Destroyer app icon" fetchpriority="high" decoding="async">
  <p id="loading-text">Loading Socialism Destroyer...</p>

@@ -83,7 +83,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     );
 
     final dayIndex = insights.maybeWhen(
-      data: (list) => DateTime.now().day % list.length,
+      data: (list) => list.isEmpty ? 0 : DateTime.now().day % list.length,
       orElse: () => 0,
     );
 
@@ -110,11 +110,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               onPressed: () => DesktopShortcuts.showHelp(context),
             ),
           IconButton(
-            tooltip: 'Sync Latest Intelligence',
+            tooltip: updateAvailable
+                ? 'Knowledge update available'
+                : 'Sync Latest Intelligence',
             onPressed: () => _openIntelligence(context),
             icon: Badge(
               isLabelVisible: updateAvailable,
-              label: const Text(''),
               backgroundColor: context.sd.accentGold,
               child: const Icon(Icons.cloud_sync_outlined),
             ),
@@ -130,9 +131,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 padding: ResponsiveLayout.pagePadding(context),
                 children: [
                   progress.when(
-                    data: (p) => SdFadeIn(
-                      child: StreakAchievementStrip(progress: p),
-                    ),
+                    data: (p) =>
+                        SdFadeIn(child: StreakAchievementStrip(progress: p)),
                     loading: () => const SizedBox(
                       height: 72,
                       child: Center(child: CircularProgressIndicator()),
@@ -180,15 +180,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     error: (_, _) => const SizedBox.shrink(),
                   ),
                   const SizedBox(height: AppSpacing.md),
-                  SdFadeIn(
-                    delayIndex: 5,
-                    child: const SuggestClaimCta(),
-                  ),
+                  SdFadeIn(delayIndex: 5, child: const SuggestClaimCta()),
                   const SizedBox(height: AppSpacing.md),
-                  SdFadeIn(
-                    delayIndex: 6,
-                    child: const MySuggestionsPanel(),
-                  ),
+                  SdFadeIn(delayIndex: 6, child: const MySuggestionsPanel()),
                   SizedBox(height: isCompact ? AppSpacing.md : AppSpacing.lg),
                   const SdSectionHeader(title: 'Explore'),
                   SizedBox(height: isCompact ? AppSpacing.xs : AppSpacing.sm),
@@ -205,8 +199,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               ),
             ),
           ),
-          if (!compactWeb)
-            HomeIntelligenceSection(syncPanelKey: _syncPanelKey),
+          if (!compactWeb) HomeIntelligenceSection(syncPanelKey: _syncPanelKey),
         ],
       ),
     );

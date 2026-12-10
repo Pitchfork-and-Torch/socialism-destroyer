@@ -3,12 +3,23 @@
 **Socialism Destroyer** (Liberty Argument Engine) - free, fully sourced claim-vs-counterclaim debate tool.
 
 **Current knowledge base:** KB 3.20.0 (updated 2026-09-26)  
-**Current app:** 2.9.0
+**Current app:** 2.9.1
 
 **Live:** https://destroyer.jonbailey.xyz/  
 **In-app:** Home intelligence strip or Sync panel -> **Changelog** (same data as this file).
 
 Knowledge-base versions below are independent of the app version (see `pubspec.yaml`).
+
+## 2.9.1 (2026-12-10)
+
+**App 2.9.1 - Archive links and small accessibility fixes**
+
+- Internet Archive links keep the real http(s) address, so Wayback opens the source instead of a percent-encoded path that misses
+- The Wayback research control shows its "Search Internet Archive" tooltip
+- Home sync control uses a small dot when a knowledge update is available, and the button name says so
+- An empty daily-insight list no longer crashes the home card
+- Web shell: skip link, and a clearer keyboard focus ring on the follow link
+- Knowledge base stays 3.20.0
 
 ## 3.20.0 (2026-09-26)
 

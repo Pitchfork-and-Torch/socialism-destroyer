@@ -24,14 +24,17 @@ final knowledgeOverlayStoreProvider = Provider<KnowledgeOverlayStore>(
 );
 
 final knowledgeServiceProvider = Provider<KnowledgeService>(
-  (ref) => KnowledgeService(overlayStore: ref.watch(knowledgeOverlayStoreProvider)),
+  (ref) =>
+      KnowledgeService(overlayStore: ref.watch(knowledgeOverlayStoreProvider)),
 );
 
 final searchServiceProvider = Provider<SearchService>(
   (ref) => SearchService(ref.watch(knowledgeServiceProvider)),
 );
 
-final localStorageProvider = Provider<LocalStorageService>((ref) => LocalStorageService());
+final localStorageProvider = Provider<LocalStorageService>(
+  (ref) => LocalStorageService(),
+);
 
 final routerProvider = Provider<GoRouter>((ref) {
   return AppRouter(
@@ -57,6 +60,9 @@ final dailyInsightProvider = FutureProvider<Map<String, String>>((ref) async {
   final insights = (json['insights'] as List<dynamic>)
       .map((e) => e as Map<String, dynamic>)
       .toList();
+  if (insights.isEmpty) {
+    return {'quote': '', 'author': '', 'dataPoint': '', 'source': ''};
+  }
   final dayIndex = DateTime.now().day % insights.length;
   final i = insights[dayIndex];
   return {

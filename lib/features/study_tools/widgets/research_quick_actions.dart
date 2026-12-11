@@ -40,7 +40,9 @@ class ResearchQuickActions extends StatelessWidget {
         label: 'Wayback',
         tooltip: 'Search Internet Archive',
         onTap: () => _open(
-          'https://web.archive.org/web/*/${Uri.encodeComponent('https://en.wikipedia.org/wiki/Special:Search?search=$q')}',
+          ResearchLinks.waybackMachine(
+            'https://en.wikipedia.org/wiki/Special:Search?search=${Uri.encodeQueryComponent(q)}',
+          ),
         ),
       ),
       _Action(
@@ -64,15 +66,7 @@ class ResearchQuickActions extends StatelessWidget {
       return Wrap(
         spacing: AppSpacing.xs,
         runSpacing: AppSpacing.xs,
-        children: actions
-            .map(
-              (a) => ActionChip(
-                avatar: Icon(a.icon, size: 16, color: sd.accentGold),
-                label: Text(a.label),
-                onPressed: a.onTap,
-              ),
-            )
-            .toList(),
+        children: actions.map((a) => _control(a, sd, compact: true)).toList(),
       );
     }
 
@@ -88,28 +82,39 @@ class ResearchQuickActions extends StatelessWidget {
           const SizedBox(height: AppSpacing.xs),
           Text(
             'Free tools to fact-check sources and dig deeper',
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: sd.textMedium,
-                ),
+            style: Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: sd.textMedium),
           ),
           const SizedBox(height: AppSpacing.sm),
           Wrap(
             spacing: AppSpacing.sm,
             runSpacing: AppSpacing.sm,
             children: actions
-                .map(
-                  (a) => OutlinedButton.icon(
-                    onPressed: a.onTap,
-                    icon: Icon(a.icon, size: 18),
-                    label: Text(a.label),
-                  ),
-                )
+                .map((a) => _control(a, sd, compact: false))
                 .toList(),
           ),
         ],
       ),
     );
   }
+}
+
+Widget _control(_Action action, SdTheme sd, {required bool compact}) {
+  final Widget control = compact
+      ? ActionChip(
+          avatar: Icon(action.icon, size: 16, color: sd.accentGold),
+          label: Text(action.label),
+          onPressed: action.onTap,
+        )
+      : OutlinedButton.icon(
+          onPressed: action.onTap,
+          icon: Icon(action.icon, size: 18),
+          label: Text(action.label),
+        );
+  final tip = action.tooltip;
+  if (tip == null || tip.isEmpty) return control;
+  return Tooltip(message: tip, child: control);
 }
 
 class _Action {

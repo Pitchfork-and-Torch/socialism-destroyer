@@ -27,6 +27,30 @@ void main() {
     );
   });
 
+  test('waybackMachine keeps the http scheme readable', () {
+    expect(
+      ResearchLinks.waybackMachine('https://www.census.gov/data/foo'),
+      'https://web.archive.org/web/*/https://www.census.gov/data/foo',
+    );
+    expect(
+      ResearchLinks.waybackMachine('example.com/path'),
+      'https://web.archive.org/web/*/https://example.com/path',
+    );
+    expect(
+      ResearchLinks.waybackMachine('https://example.com/a b'),
+      'https://web.archive.org/web/*/https://example.com/a%20b',
+    );
+    expect(
+      ResearchLinks.waybackMachine('  '),
+      'https://web.archive.org/web/*/',
+    );
+    final uri = Uri.parse(
+      ResearchLinks.waybackMachine('https://www.census.gov/data/foo'),
+    );
+    expect(uri.host, 'web.archive.org');
+    expect(uri.path, contains('https://www.census.gov/data/foo'));
+  });
+
   test('archiveSaveNow trims and handles empty', () {
     expect(
       ResearchLinks.archiveSaveNow('  example.com  '),

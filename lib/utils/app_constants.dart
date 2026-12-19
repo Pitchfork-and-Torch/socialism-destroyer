@@ -25,4 +25,11 @@ abstract final class AppConstants {
   static const String githubIssuesUrl =
       'https://github.com/Pitchfork-and-Torch/socialism-destroyer/issues';
 
+  /// Public website and the store-facing legal pages served from it.
+  static const String websiteUrl = 'https://destroyer.jonbailey.xyz/';
+  static const String privacyPolicyUrl =
+      'https://destroyer.jonbailey.xyz/privacy.html';
+  static const String supportUrl = 'https://destroyer.jonbailey.xyz/support.html';
+  static const String sourceCodeUrl =
+      'https://github.com/Pitchfork-and-Torch/socialism-destroyer';
 }

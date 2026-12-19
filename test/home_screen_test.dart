@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -132,6 +133,46 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
     await tester.pump(const Duration(milliseconds: 100));
       expect(find.byKey(const Key('crusher')), findsOneWidget);
+    });
+
+    testWidgets('about action opens privacy, support, and licenses links',
+        (tester) async {
+      await pumpHome(tester, const Size(390, 844));
+      await tester.tap(find.byTooltip('About, privacy and support'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(find.text('Privacy Policy'), findsOneWidget);
+      expect(find.text('Support'), findsOneWidget);
+      expect(find.text('Open-source licenses'), findsOneWidget);
+      expect(find.textContaining('No account, no ads'), findsOneWidget);
+    });
+
+    testWidgets('voice input waits for a tap before touching the speech plugin',
+        (tester) async {
+      const channel = MethodChannel('plugin.csdcorp.com/speech_to_text');
+      final calls = <String>[];
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        channel,
+        (call) async {
+          calls.add(call.method);
+          // Report "unavailable" so the widget never starts listening.
+          return false;
+        },
+      );
+      addTearDown(() => tester.binding.defaultBinaryMessenger
+          .setMockMethodCallHandler(channel, null));
+
+      await pumpHome(tester, const Size(390, 844));
+      expect(calls, isEmpty,
+          reason: 'permission prompts must wait for the user to tap the mic');
+
+      await tester.tap(find.bySemanticsLabel('Start voice input'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(calls, contains('initialize'));
+      expect(find.textContaining('Voice input is not available'), findsOneWidget);
+      // Let the snackbar timer expire so no timers are pending at teardown.
+      await tester.pump(const Duration(seconds: 5));
     });
   });
 }

@@ -1,16 +1,25 @@
+import 'package:flutter/widgets.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../models/book.dart';
 import '../../../models/claim.dart';
 import '../../../services/claim_export_service.dart';
+import '../../../utils/share_origin.dart';
 
 /// Centralized share/export text builders for surfaces across the app.
 abstract final class ShareActions {
+  /// Pass the tapped control's [context] when available so the iPad share
+  /// popover anchors to it; otherwise it anchors to the centre of the view.
   static Future<void> shareText(
     String text, {
     String? subject,
+    BuildContext? context,
   }) =>
-      Share.share(text, subject: subject);
+      Share.share(
+        text,
+        subject: subject,
+        sharePositionOrigin: ShareOrigin.of(context),
+      );
 
   static Future<void> shareInsight(Map<String, String> insight) {
     final quote = insight['quote'] ?? '';

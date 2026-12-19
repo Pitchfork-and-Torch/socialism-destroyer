@@ -8,6 +8,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../models/crusher_result.dart';
 import '../../../utils/binary_share.dart';
+import '../../../utils/share_origin.dart';
 import '../widgets/crusher_share_card.dart';
 
 /// Export crusher results as markdown, PDF, or shareable image card.
@@ -72,7 +73,11 @@ abstract final class CrusherExportService {
   }
 
   static Future<void> shareMarkdown(CrusherResult result) async {
-    await Share.share(toMarkdown(result), subject: 'Argument Crusher Response');
+    await Share.share(
+      toMarkdown(result),
+      subject: 'Argument Crusher Response',
+      sharePositionOrigin: ShareOrigin.of(),
+    );
   }
 
   /// One-click copy of the full steelman → rebuttal markdown for pasting into debates.

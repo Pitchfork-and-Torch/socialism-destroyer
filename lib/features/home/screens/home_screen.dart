@@ -7,6 +7,7 @@ import '../../../themes/themes.dart';
 import '../../../utils/responsive_layout.dart';
 import '../../shared/router/app_router.dart';
 import '../providers/home_providers.dart';
+import '../../shared/widgets/about_sheet.dart';
 import '../../shared/widgets/desktop_shortcuts.dart';
 import '../../shared/providers/web_chrome_providers.dart';
 import '../../sync/providers/knowledge_sync_providers.dart';
@@ -119,6 +120,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               backgroundColor: context.sd.accentGold,
               child: const Icon(Icons.cloud_sync_outlined),
             ),
+          ),
+          IconButton(
+            tooltip: 'About, privacy and support',
+            onPressed: () => showAboutSheet(context),
+            icon: const Icon(Icons.info_outline_rounded),
           ),
         ],
       ),

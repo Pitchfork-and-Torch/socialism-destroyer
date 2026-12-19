@@ -9,6 +9,7 @@ import 'package:share_plus/share_plus.dart';
 import '../../../models/claim.dart';
 import '../../../services/claim_export_service.dart';
 import '../../../themes/themes.dart';
+import '../../../utils/share_origin.dart';
 import '../providers/claim_detail_providers.dart';
 
 /// Favorite, note, share, Battle Brief, and export actions for claim detail.
@@ -78,6 +79,7 @@ class ClaimDetailToolbar extends ConsumerWidget {
             onPressed: () => Share.share(
               ClaimExportService.toMarkdown(claim),
               subject: claim.title,
+              sharePositionOrigin: ShareOrigin.of(context),
             ),
           ),
           _ActionIcon(

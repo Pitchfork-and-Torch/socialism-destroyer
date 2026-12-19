@@ -8,6 +8,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../models/debate_session.dart';
 import '../../../utils/binary_share.dart';
+import '../../../utils/share_origin.dart';
 import '../widgets/debate_share_card.dart';
 
 /// Export multi-turn debate transcripts as Markdown, branded PDF, or image card.
@@ -101,6 +102,7 @@ abstract final class DebateExportService {
     await Share.share(
       toMarkdown(session),
       subject: 'Debate: ${session.title}',
+      sharePositionOrigin: ShareOrigin.of(),
     );
   }
 

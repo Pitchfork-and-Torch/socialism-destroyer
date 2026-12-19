@@ -1,10 +1,13 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
 import '../../../themes/themes.dart';
 
 /// Mic toggle that streams recognized speech into a text callback.
+///
+/// Speech recognition is initialized lazily on the first tap so the
+/// microphone / speech-recognition permission prompts appear in context
+/// (App Store Review Guideline 5.1.1) instead of on every cold start.
 class VoiceInputButton extends StatefulWidget {
   const VoiceInputButton({
     super.key,
@@ -21,18 +24,17 @@ class VoiceInputButton extends StatefulWidget {
 
 class _VoiceInputButtonState extends State<VoiceInputButton> {
   final _speech = SpeechToText();
-  bool _ready = false;
+  bool? _ready;
+  bool _initializing = false;
   bool _listening = false;
 
-  @override
-  void initState() {
-    super.initState();
-    _initSpeech();
-  }
-
-  Future<void> _initSpeech() async {
+  Future<bool> _ensureInitialized() async {
+    final ready = _ready;
+    if (ready != null) return ready;
+    if (_initializing) return false;
+    _initializing = true;
     try {
-      _ready = await _speech.initialize(
+      final ok = await _speech.initialize(
         onStatus: (s) {
           if (s == 'done' || s == 'notListening') {
             if (mounted) setState(() => _listening = false);
@@ -42,27 +44,34 @@ class _VoiceInputButtonState extends State<VoiceInputButton> {
           if (mounted) setState(() => _listening = false);
         },
       );
-      if (mounted) setState(() {});
+      _ready = ok;
     } catch (_) {
       _ready = false;
+    } finally {
+      _initializing = false;
     }
+    if (mounted) setState(() {});
+    return _ready ?? false;
   }
 
   Future<void> _toggle() async {
-    if (!_ready) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('Voice input is not available on this device.'),
-          ),
-        );
-      }
+    if (_listening) {
+      await _speech.stop();
+      if (mounted) setState(() => _listening = false);
       return;
     }
 
-    if (_listening) {
-      await _speech.stop();
-      setState(() => _listening = false);
+    final ready = await _ensureInitialized();
+    if (!mounted) return;
+    if (!ready) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text(
+            'Voice input is not available. Check microphone and speech '
+            'recognition permissions in Settings.',
+          ),
+        ),
+      );
       return;
     }
 
@@ -90,7 +99,6 @@ class _VoiceInputButtonState extends State<VoiceInputButton> {
   @override
   Widget build(BuildContext context) {
     final sd = context.sd;
-    final enabled = _ready || kIsWeb;
 
     return Semantics(
       label: _listening ? 'Stop voice input' : 'Start voice input',
@@ -102,7 +110,7 @@ class _VoiceInputButtonState extends State<VoiceInputButton> {
         shape: const CircleBorder(),
         child: InkWell(
           customBorder: const CircleBorder(),
-          onTap: enabled ? _toggle : null,
+          onTap: _initializing ? null : _toggle,
           child: SizedBox(
             width: widget.size,
             height: widget.size,

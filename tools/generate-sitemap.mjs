@@ -97,6 +97,8 @@ const staticRoutes = [
   { loc: '/library', priority: '0.9', changefreq: 'weekly' },
   { loc: '/study-tools', priority: '0.75', changefreq: 'monthly' },
   { loc: '/llms.txt', priority: '0.85', changefreq: 'weekly' },
+  { loc: '/support.html', priority: '0.5', changefreq: 'monthly' },
+  { loc: '/privacy.html', priority: '0.4', changefreq: 'yearly' },
 ];
 
 const claimUrls = [...claimIds]

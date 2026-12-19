@@ -4,6 +4,8 @@ Socialism Destroyer is **store-ready** in product terms: free educational refere
 
 This document is the operator checklist for **TestFlight / App Store / Play Console**. Builds still require platform SDKs (Xcode on macOS; Android SDK + signing keys).
 
+For the Apple App Store specifically, use **[APP_STORE_RELEASE.md](APP_STORE_RELEASE.md)**: it has the paste-ready App Store Connect metadata, the age-rating and privacy-label answers, the archive/upload commands, and the short list of steps that need the Apple Developer account.
+
 ## Product positioning (store copy)
 
 | Field | Suggested copy |
@@ -36,7 +38,7 @@ Socialism Destroyer is a free, offline-first Liberty Argument Engine. Explore a 
 | Tracking | None |
 | Optional AI | Only if operator/user supplies `OPENAI_API_KEY`  -  not in production web bundle |
 
-Privacy policy URL (set when publishing): use your public policy page on jonbailey.xyz or GitHub SECURITY.md + product privacy section.
+Privacy policy URL: `https://destroyer.jonbailey.xyz/privacy.html` (source: `web/privacy.html`). Support URL: `https://destroyer.jonbailey.xyz/support.html`. Both are linked in-app from Home > info icon.
 
 ## Screenshots to capture (all platforms)
 
@@ -63,8 +65,8 @@ flutter build appbundle --release
 # → build/app/outputs/bundle/release/app-release.aab
 
 # iOS (macOS)
-flutter build ipa
-# Upload via Xcode Organizer / Transporter → TestFlight
+flutter build ipa --release --export-method app-store
+# Upload via Xcode Organizer / Transporter / xcrun altool → TestFlight (see APP_STORE_RELEASE.md)
 
 # Windows
 flutter build windows --release
@@ -74,9 +76,9 @@ flutter build windows --release
 
 Confirm in platform configs before first submission:
 
-- Android `applicationId`  -  `android/app/build.gradle.kts`  
-- iOS bundle ID  -  Xcode `Runner` target  
-- Signing: Play App Signing; Apple Developer team + Sign in with Apple only if enabling native auth  
+- Android `applicationId`  -  `android/app/build.gradle.kts` (`com.libertyengine.socialism_destroyer`)  
+- iOS bundle ID  -  `com.libertyengine.socialismDestroyer` in `ios/Runner.xcodeproj` (Xcode `Runner` target)  
+- Signing: Play App Signing; Apple Developer team selected once in Xcode. No App ID capabilities are needed unless native sign-in is enabled later  
 
 ## Review notes (what to tell reviewers)
 

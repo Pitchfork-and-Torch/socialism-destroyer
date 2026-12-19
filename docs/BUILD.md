@@ -6,7 +6,7 @@
 |----------|--------------|
 | **Windows .exe** | Visual Studio 2022+ with "Desktop development with C++", Windows Developer Mode (symlinks) |
 | **Android** | Android Studio, SDK 34+, JDK 17 |
-| **iOS / iPadOS** | macOS, Xcode 15+, Apple Developer account (Sign in with Apple) |
+| **iOS / iPadOS** | macOS, Xcode 16+, CocoaPods, Apple Developer account. Release runbook: [APP_STORE_RELEASE.md](APP_STORE_RELEASE.md) |
 | **macOS** | macOS, Xcode, entitlements in `macos/Runner/*.entitlements` |
 | **Linux** | `clang`, `cmake`, `ninja-build`, `pkg-config`, GTK dev libs |
 | **Web PWA** | Chrome or Edge; build with `--no-wasm-dry-run` if wasm dry-run crashes on Windows |

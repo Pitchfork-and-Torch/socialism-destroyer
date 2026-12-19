@@ -156,7 +156,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/adr/](docs/adr/).
 | Knowledge sync | Shipped | Optional CDN delta under `/knowledge`; bundled KB is the offline baseline |
 | Study tools | Shipped | Outbound links (Scholar, FRED, Archive, OLL, Gutenberg, Fraser, Heritage, World Bank PIP, ...) |
 | Suggest a claim | Shipped | Local queue; curator merge required |
-| Store listing | Not shipped | See [docs/STORE-SUBMISSION.md](docs/STORE-SUBMISSION.md) |
+| Store listing | Not shipped | iOS project is submission-ready; see [docs/APP_STORE_RELEASE.md](docs/APP_STORE_RELEASE.md) and [docs/STORE-SUBMISSION.md](docs/STORE-SUBMISSION.md) |
 
 See [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for release checklists.
 
@@ -234,7 +234,8 @@ The publish script swaps in `.env.web.publish` (no API secrets) before `flutter 
 ## Legal and privacy
 
 - MIT license ([LICENSE](LICENSE)).
-- Reading progress, highlights, notes, and suggestions stay on-device on the web build.
+- Privacy policy: [destroyer.jonbailey.xyz/privacy.html](https://destroyer.jonbailey.xyz/privacy.html) (source: `web/privacy.html`). Support: [destroyer.jonbailey.xyz/support.html](https://destroyer.jonbailey.xyz/support.html).
+- Reading progress, highlights, notes, and suggestions stay on-device on every platform.
 - Fair-use quotes only in claim summaries.
 - Community **Suggest New Claim** flow (no account; saved locally; see [docs/ADDING-CLAIMS.md](docs/ADDING-CLAIMS.md)).
 - Public-domain texts only in the bundled library; copyrighted titles are catalog links.

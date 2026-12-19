@@ -21,7 +21,7 @@ Socialism Destroyer is prepared for continued content expansion and multi-channe
 |---------|---------|--------|
 | **Windows .exe** | `flutter build windows --release` | `build/windows/x64/runner/Release/socialism_destroyer.exe` |
 | **Android APK** | `flutter build apk --release` | `build/app/outputs/flutter-apk/app-release.apk` |
-| **iOS / TestFlight** | `flutter build ipa` (macOS + Xcode) | Archive via Xcode → TestFlight |
+| **iOS / TestFlight** | `flutter build ipa --release --export-method app-store` (macOS + Xcode) | `build/ios/ipa/*.ipa` → TestFlight; see [APP_STORE_RELEASE.md](APP_STORE_RELEASE.md) |
 | **macOS** | `flutter build macos --release` | `build/macos/Build/Products/Release/` |
 | **Web PWA** | `flutter build web --release --no-wasm-dry-run` | `build/web/` |
 
@@ -43,10 +43,13 @@ Full metadata, privacy labels, screenshot list, and review notes: **[STORE-SUBMI
 
 ### iOS / TestFlight
 
-- [ ] Apple Developer account + App ID with Sign in with Apple capability
-- [ ] Configure `ios/Runner` signing team in Xcode
-- [ ] Privacy manifest / App Store metadata (truth-first reference app positioning)
-- [ ] Upload build: Xcode Organizer or `xcrun altool`
+Full walkthrough, paste-ready App Store Connect metadata, and the list of steps that need the Apple Developer account: **[APP_STORE_RELEASE.md](APP_STORE_RELEASE.md)**.
+
+- [ ] Apple Developer account; App ID `com.libertyengine.socialismDestroyer` (no capabilities needed)
+- [ ] Select the signing team once in Xcode (`ios/Runner.xcworkspace`)
+- [ ] `flutter build ipa --release --export-method app-store`
+- [ ] Upload: Xcode Organizer, Transporter, or `xcrun altool --upload-app`
+- [ ] Privacy manifest, usage descriptions and export-compliance flag ship in the repo; answer "Data Not Collected" in App Store Connect
 
 ### Google Play
 
@@ -82,7 +85,7 @@ See [content-pipeline.md](content-pipeline.md) for seeding v2 claims, manifest b
 
 | Platform | Min target | Notes |
 |----------|------------|-------|
-| iOS / iPadOS | 13+ | Split-view on iPad |
+| iOS / iPadOS | 15+ | Split-view on iPad; minimum set by current Flutter stable |
 | Android | API 24+ | Adaptive icon + Android 12 splash |
 | Windows | 10+ | Keyboard shortcuts (Ctrl+1-4, Ctrl+K) |
 | macOS | 11+ | Native icon set |

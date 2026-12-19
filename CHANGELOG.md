@@ -10,6 +10,18 @@
 
 Knowledge-base versions below are independent of the app version (see `pubspec.yaml`).
 
+## Unreleased
+
+**iOS / iPadOS App Store readiness**
+
+- iOS: privacy manifest (`PrivacyInfo.xcprivacy`), `ITSAppUsesNonExemptEncryption = false`, speech-recognition and photo-library usage descriptions, `LSApplicationQueriesSchemes` for source links, minimum iOS 15, navy launch screen, Podfile for the remaining CocoaPods plugin, and an empty entitlements file (no sign-in or associated-domain capabilities are shipped)
+- Voice input asks for microphone and speech permission only when the mic button is tapped, not on every launch
+- Home app bar gains an About sheet with Privacy Policy, Support, source, and open-source licenses on every platform
+- Website: `/privacy.html` and `/support.html` (App Store privacy and support URLs)
+- CI: unsigned `flutter build ios --release --no-codesign` check on macOS
+- Docs: `docs/APP_STORE_RELEASE.md` with paste-ready App Store Connect metadata and the archive/upload runbook
+- Knowledge base stays 3.21.0
+
 ## 3.21.0 (2026-12-19)
 
 **v3.21.0 - Social Security Desk**

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Intentionally empty. The shipped iOS app has no sign-in, no cloud
+	  account, no push notifications and no universal links, so it needs no
+	  App ID capabilities. If native Sign in with Apple is ever enabled, add
+	  com.apple.developer.applesignin here and the matching capability on the
+	  App ID in the Apple Developer portal (see docs/APP_STORE_RELEASE.md).
+	-->
+</dict>
+</plist>

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "kbVersion": "3.21.0",
+  "bundleId": "high-intent-wave11-v321",
+  "priority": 10,
+  "updatedAt": "2026-12-19T18:00:00Z",
+  "contentHash": "sha256:48f2c98280127d10d5745c6477150e2d866c6e76d49989eb54b5dbe76afb6fad",
+  "claims": [
+    {
+      "schemaVersion": 2,
+      "revision": 1,
+      "updatedAt": "2026-12-19T18:00:00Z",
+      "kbVersion": "3.21.0",
+      "id": "scrap-payroll-tax-cap",
+      "topicId": "social-security-desk",
+      "topicPath": "/government-intervention/social-security",
+      "title": "Scrap the Payroll Tax Cap",
+      "socialistClaimText": "High earners stop paying Social Security tax once wages cross the annual cap, so the tax is regressive against families who pay on every dollar. Scrap the cap. Apply the same 6.2 percent employee rate to all earnings. That one fairness fix funds the benefits already promised.",
+      "executiveSummary": "IRS Topic No. 751 states that the Social Security rate is 6.2 percent for the employer and 6.2 percent for the employee, 12.4 percent combined, and that only Social Security has a wage base limit. Medicare is 1.45 percent on each side with no wage base, plus a 0.9 percent Additional Medicare Tax on an employee's wages above $200,000, with no employer match. The same IRS page states the Social Security wage base limit for earnings in 2027 is $192,300. SSA's 2026 COLA fact sheet states the 2026 OASDI maximum taxable earnings are $184,500, up from $176,100 in 2025, and that Medicare has no maximum. The Office of the Chief Actuary scores options against the 2026 Trustees Report, whose combined OASDI 75-year actuarial balance is -4.42 percent of taxable payroll. Provision E3.14 in that scoring eliminates the employer taxable maximum in 2027 and raises the employee maximum until taxable earnings equal 90 percent of covered earnings. The Actuary's summary for E3.14 changes the long-range actuarial balance by 1.56 percent of payroll and eliminates 35 percent of the long-range shortfall. That is not a paid-in-full repair, and it is not the same policy as taxing every wage at 12.4 percent with no benefit credit.",
+      "evidenceBullets": [
+        "IRS Topic No. 751: Social Security tax is 6.2 percent each for employer and employee. Only Social Security has a wage base. The limit for earnings in 2027 is $192,300. Medicare has no wage base.",
+        "SSA 2026 COLA fact sheet: OASDI maximum taxable earnings are $184,500 in 2026 and were $176,100 in 2025. The OASDI portion is 6.2 percent up to that maximum. Medicare has no maximum.",
+        "SSA Office of the Chief Actuary, 2026 Trustees assumptions, provision E3.14: eliminating the employer cap in 2027 and lifting the employee cap toward 90 percent of covered earnings removes 35 percent of the long-range shortfall. Current-law long-range balance is -4.42 percent of payroll."
+      ],
+      "fallacies": [
+        "single-cause fallacy",
+        "seen vs unseen"
+      ],
+      "sources": [
+        {
+          "id": "irs-tc751",
+          "title": "IRS: Topic No. 751, Social Security and Medicare withholding rates",
+          "url": "https://www.irs.gov/taxtopics/tc751",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "IRS Topic No. 751: Social Security tax 6.2 percent each for employer and employee. Wage base limit for earnings in 2027 is $192,300. Medicare has no wage base limit."
+        },
+        {
+          "id": "ssa-cola-2026",
+          "title": "SSA: 2026 Cost-of-Living Adjustment fact sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "SSA 2026 COLA fact sheet: OASDI maximum taxable earnings $184,500 in 2026, $176,100 in 2025. OASDI rate 6.2 percent up to that maximum. Medicare has no limit."
+        },
+        {
+          "id": "ssa-ocact-e314",
+          "title": "SSA Office of the Chief Actuary: provision E3.14, 2026 Trustees assumptions",
+          "url": "https://www.ssa.gov/OACT/solvency/provisions/charts/chart_run260.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "Chief Actuary provision E3.14, estimates based on the 2026 Trustees Report: employer taxable maximum eliminated in 2027, employee maximum raised toward 90 percent of covered earnings. Long-range balance change 1.56 percent of payroll. Shortfall eliminated 35 percent. Current-law long-range balance -4.42."
+        }
+      ],
+      "whyItMatters": "The cap is a real wage base, not a secret exemption from all payroll tax, and the Chief Actuary's scored cap change does not by itself pay the full 75-year shortfall.",
+      "relatedClaimIds": [
+        "wealth-tax-free-lunch",
+        "tax-unrealized-gains-is-justice"
+      ],
+      "tags": [
+        "social-security-desk",
+        "payroll-tax",
+        "oasdi",
+        "taxable-maximum"
+      ],
+      "embeddingText": "scrap the social security payroll tax cap taxable maximum 184500 192300 OASDI 6.2 percent chief actuary E3.14",
+      "searchText": "scrap the social security payroll tax cap"
+    },
+    {
+      "schemaVersion": 2,
+      "revision": 1,
+      "updatedAt": "2026-12-19T18:00:00Z",
+      "kbVersion": "3.21.0",
+      "id": "trust-fund-is-a-vault",
+      "topicId": "social-security-desk",
+      "topicPath": "/government-intervention/social-security",
+      "title": "The Trust Fund Is a Funded Vault",
+      "socialistClaimText": "Workers paid in for decades and built a trust fund that sits apart from the rest of the federal budget. Those reserves are backed by the full faith and credit of the United States, the same promise as any Treasury bond. Talk of a cash shortfall is a scare tactic aimed at cutting earned benefits.",
+      "executiveSummary": "42 U.S.C. 401(a) creates the Federal Old-Age and Survivors Insurance Trust Fund on the books of the Treasury of the United States. Section 401(d) tells the Managing Trustee to invest the portion not required for current withdrawals only in interest-bearing obligations of the United States or obligations guaranteed by the United States. Obligations issued for purchase by the trust funds must state that they are supported by the full faith and credit of the United States and that the United States is pledged to pay principal and interest. That is a legal claim on the Treasury, invested because the statute says so. It is not a pile of private stocks or plant and equipment. The 2026 Trustees Report, under intermediate assumptions, says combined OASDI reserves and projected income cover scheduled costs until reserves are depleted in the third quarter of 2034. The same highlights say that upon that depletion, continuing income pays 83 percent of scheduled benefits. The report's current-dollar table projects 2026 total income of $1,493.2 billion and cost of $1,696.8 billion. Redeeming an intragovernmental claim still has to be financed when benefits exceed tax income.",
+      "evidenceBullets": [
+        "42 U.S.C. 401(a) creates the OASI trust fund on the books of the Treasury. Section 401(d) limits investment to U.S. obligations and requires special-issue obligations to state the full faith and credit of the United States.",
+        "2026 OASDI Trustees Report highlights: under intermediate assumptions, combined reserves are depleted in the third quarter of 2034, and continuing income then pays 83 percent of scheduled benefits.",
+        "2026 Trustees current-dollar operations table: projected 2026 OASDI total income $1,493.2 billion, cost $1,696.8 billion."
+      ],
+      "fallacies": [
+        "false equivalence",
+        "equivocation"
+      ],
+      "sources": [
+        {
+          "id": "usc-42-401",
+          "title": "42 U.S.C. 401, Trust Funds",
+          "url": "https://uscode.house.gov/us/usc/t42/s401/",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "42 U.S.C. 401(a) creates the Federal Old-Age and Survivors Insurance Trust Fund on the books of the Treasury. Section 401(d) requires investment in U.S. obligations and full-faith-and-credit language on special-issue obligations."
+        },
+        {
+          "id": "ssa-tr2026-highlights",
+          "title": "SSA: 2026 OASDI Trustees Report, overview highlights",
+          "url": "https://www.ssa.gov/OACT/TR/2026/II_A_highlights.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 Trustees Report, intermediate assumptions: combined OASDI reserves depleted in the third quarter of 2034. Continuing income then pays 83 percent of scheduled benefits. 75-year OASDI actuarial balance -4.42 percent of taxable payroll."
+        },
+        {
+          "id": "ssa-tr2026-dollars",
+          "title": "SSA: 2026 OASDI Trustees Report, combined trust fund operations in current dollars",
+          "url": "https://www.ssa.gov/oact/TR/2026/lr6g2.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 Trustees Report table of combined OASI and DI operations: projected 2026 total income $1,493.2 billion and cost $1,696.8 billion. Reserves of the combined funds become depleted in 2034 under intermediate assumptions."
+        }
+      ],
+      "whyItMatters": "A statute that creates a trust fund on the books of the Treasury, and invests it in Treasury obligations, is not the same thing as a funded private pension.",
+      "relatedClaimIds": [
+        "mmt-deficits-do-not-bind",
+        "abolish-the-debt-ceiling"
+      ],
+      "tags": [
+        "social-security-desk",
+        "trust-fund",
+        "treasury-securities"
+      ],
+      "embeddingText": "social security trust fund vault 42 usc 401 special issue treasury full faith and credit depletion 2034",
+      "searchText": "social security trust fund is a funded vault"
+    },
+    {
+      "schemaVersion": 2,
+      "revision": 1,
+      "updatedAt": "2026-12-19T18:00:00Z",
+      "kbVersion": "3.21.0",
+      "id": "paygo-beats-private-savings",
+      "topicId": "social-security-desk",
+      "topicPath": "/government-intervention/social-security",
+      "title": "Pay-As-You-Go Beats Compounded Savings",
+      "socialistClaimText": "Social Security pays a guaranteed, inflation-indexed annuity and keeps Wall Street fees and market crashes out of retirement. Private accounts leave low earners behind and put seniors at the mercy of the ticker. A universal pay-as-you-go system is always safer than individual savings.",
+      "executiveSummary": "The 2026 Trustees Report describes OASDI as a program whose cost rate moves with the number of covered workers per beneficiary. There were about 2.6 covered workers for every OASDI beneficiary in 2025. Under the intermediate assumptions that ratio falls to about 1.9 by 2075. The same report projects that combined reserves are depleted in the third quarter of 2034, after which continuing income pays 83 percent of scheduled benefits, not 100 percent. Pay-as-you-go means current taxes pay current benefits. A falling worker ratio is the pressure on that design. The report does not call the payable benefit risk-free, and it does not say a private account is risk-free either. The claim that pay-as-you-go is always safer skips the payable-benefit cut the Trustees already project.",
+      "evidenceBullets": [
+        "2026 Trustees Report, section II.D: about 2.6 covered workers per OASDI beneficiary in 2025, projected at about 1.9 by 2075 under intermediate assumptions.",
+        "2026 Trustees Report highlights: combined OASDI reserves are depleted in the third quarter of 2034. Continuing income then pays 83 percent of scheduled benefits.",
+        "The worker-to-beneficiary decline is the demographic pressure on a system that pays current benefits from current taxes."
+      ],
+      "fallacies": [
+        "nirvana fallacy",
+        "single-cause fallacy"
+      ],
+      "sources": [
+        {
+          "id": "ssa-tr2026-workers",
+          "title": "SSA: 2026 OASDI Trustees Report, projections of future financial status",
+          "url": "https://www.ssa.gov/oact/TR/2026/II_D_project.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 Trustees Report, section II.D: about 2.6 covered workers per OASDI beneficiary in 2025, falling to about 1.9 by 2075 under intermediate assumptions."
+        },
+        {
+          "id": "ssa-tr2026-payable",
+          "title": "SSA: 2026 OASDI Trustees Report, overview highlights",
+          "url": "https://www.ssa.gov/OACT/TR/2026/II_A_highlights.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 Trustees Report highlights: combined OASDI fund depleted in the third quarter of 2034. Upon depletion, projected income pays 83 percent of scheduled benefits."
+        },
+        {
+          "id": "ssa-tr2026-summary",
+          "title": "SSA: Status of the Social Security and Medicare programs, 2026 summary",
+          "url": "https://www.ssa.gov/oact/TRSUM/tr26summary.pdf",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 trustees summary: if OASI and DI were combined, reserves would be depleted in the third quarter of 2034 and continuing income would pay 83 percent of scheduled benefits. OASDI actuarial deficit 4.42 percent of taxable payroll."
+        }
+      ],
+      "whyItMatters": "A pay-as-you-go annuity has demographic risk. The Trustees already project that scheduled benefits are not fully payable after reserve depletion.",
+      "relatedClaimIds": [
+        "soft-despotism-welfare-state"
+      ],
+      "tags": [
+        "social-security-desk",
+        "pay-as-you-go",
+        "demographics"
+      ],
+      "embeddingText": "pay as you go social security workers per beneficiary 2.6 to 1.9 depletion 2034 payable benefits 83 percent",
+      "searchText": "pay as you go social security beats private savings"
+    },
+    {
+      "schemaVersion": 2,
+      "revision": 1,
+      "updatedAt": "2026-12-19T18:00:00Z",
+      "kbVersion": "3.21.0",
+      "id": "payroll-tax-hike-free-fix",
+      "topicId": "social-security-desk",
+      "topicPath": "/government-intervention/social-security",
+      "title": "Just Hike Payroll Taxes to Guarantee Benefits",
+      "socialistClaimText": "The long-term Social Security shortfall is easy to close. Raise the payroll tax a little on workers and employers and guarantee full benefits forever. Employers pay half the statutory rate, so working families carry only half the cost. There is no need to raise the retirement age or slow the growth of benefits.",
+      "executiveSummary": "IRS Topic No. 751 states the current Social Security rate at 6.2 percent for the employer and 6.2 percent for the employee, 12.4 percent combined, up to the annual wage base. SSA's 2026 COLA fact sheet states the same 6.2 percent OASDI rate. The 2026 Trustees Report puts the 75-year OASDI actuarial balance at -4.42 percent of taxable payroll, a deficit 0.60 percentage points wider than in the 2025 report. Under those intermediate assumptions, combined reserves last until the third quarter of 2034, and continuing income then pays 83 percent of scheduled benefits. A gap reported at 4.42 percent of taxable payroll, set next to a 12.4 percent statutory rate, is not a token adjustment. The statutory split assigns half the rate to the employer on the form. The Trustees Report does not show current-law income paying 100 percent of scheduled benefits after reserve depletion.",
+      "evidenceBullets": [
+        "IRS Topic No. 751 and the SSA 2026 COLA fact sheet: OASDI tax is 6.2 percent for the employee and 6.2 percent for the employer, 12.4 percent combined, up to the annual maximum.",
+        "2026 Trustees Report: 75-year OASDI actuarial balance is -4.42 percent of taxable payroll, 0.60 percentage points worse than the 2025 report.",
+        "The same report projects combined reserve depletion in the third quarter of 2034, with 83 percent of scheduled benefits payable from continuing income."
+      ],
+      "fallacies": [
+        "nirvana fallacy",
+        "single-cause fallacy"
+      ],
+      "sources": [
+        {
+          "id": "irs-tc751-rate",
+          "title": "IRS: Topic No. 751, Social Security and Medicare withholding rates",
+          "url": "https://www.irs.gov/taxtopics/tc751",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "IRS Topic No. 751: current Social Security tax rate is 6.2 percent for the employer and 6.2 percent for the employee, 12.4 percent total, subject to the annual wage base."
+        },
+        {
+          "id": "ssa-cola-rate-2026",
+          "title": "SSA: 2026 Cost-of-Living Adjustment fact sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "SSA 2026 COLA fact sheet: the Social Security portion (OASDI) is 6.2 percent on earnings up to the taxable maximum. The 7.65 percent combined employee rate includes Medicare."
+        },
+        {
+          "id": "ssa-tr2026-balance",
+          "title": "SSA: 2026 OASDI Trustees Report, overview highlights",
+          "url": "https://www.ssa.gov/OACT/TR/2026/II_A_highlights.html",
+          "doi": null,
+          "type": "government",
+          "accessedAt": "2026-12-19",
+          "citation": "2026 Trustees Report highlights: OASDI 75-year actuarial balance -4.42 percent of taxable payroll. Combined reserves depleted in the third quarter of 2034. Payable share of scheduled benefits at depletion is 83 percent."
+        }
+      ],
+      "whyItMatters": "Calling a payroll-tax increase slight skips the size of the actuarial deficit the Trustees report against the 12.4 percent rate already on the books.",
+      "relatedClaimIds": [
+        "twenty-five-dollar-minimum-wage",
+        "scrap-payroll-tax-cap"
+      ],
+      "tags": [
+        "social-security-desk",
+        "payroll-tax",
+        "actuarial-balance"
+      ],
+      "embeddingText": "raise the social security payroll tax 12.4 percent actuarial deficit 4.42 percent of taxable payroll guarantee benefits",
+      "searchText": "just hike the social security payroll tax to guarantee benefits"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 A sourced claim-vs-counterclaim engine for individual liberty and free markets. Every entry steelmans the opposing argument first, then answers with government data, academic research, historical archives, and public-domain primaries. No slogans in place of evidence.
 
 [![Live](https://img.shields.io/badge/live-destroyer.jonbailey.xyz-02569B)](https://destroyer.jonbailey.xyz)
+[![iOS App Store](https://img.shields.io/badge/iOS-App%20Store-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/socialism-destroyer/id6849737953)
 [![App](https://img.shields.io/badge/app-2.9.1-1B4F72)](https://destroyer.jonbailey.xyz)
 [![KB](https://img.shields.io/badge/KB-3.21.0-117A65)](https://destroyer.jonbailey.xyz)
 [![Flutter](https://img.shields.io/badge/Dart-3.12+-02569B?logo=flutter)](https://flutter.dev)
@@ -14,7 +15,7 @@ A sourced claim-vs-counterclaim engine for individual liberty and free markets. 
 
 ## What this is
 
-Socialism Destroyer is a **reference and practice tool**, not a meme app. The live product is the free web app at [destroyer.jonbailey.xyz](https://destroyer.jonbailey.xyz). The same Flutter codebase can be built for iOS, Android, Windows, macOS, and Linux; store distribution is **not shipped** (Phase 8).
+Socialism Destroyer is a **reference and practice tool**, not a meme app. It is live on the web at [destroyer.jonbailey.xyz](https://destroyer.jonbailey.xyz) and on the [iOS App Store](https://apps.apple.com/app/socialism-destroyer/id6849737953). The same Flutter codebase can also be built for Android, Windows, macOS, and Linux.
 
 **Current corpus (KB 3.21.0):** 229 unique curated claims (legacy seed plus v2 bundles, de-duplicated by id), 11 top-level topic families, 120 bundled public-domain full texts, and 16 catalog-only copyrighted titles with external links.
 
@@ -32,7 +33,7 @@ Leftover auth packages exist in `pubspec.yaml` for optional native experiments. 
 | Steelman then rebut | `socialistClaimText` is the strongest opposing formulation before the counter |
 | No ad hominem | Evidence, incentives, calculation problems, historical outcomes |
 | Offline-first | Bundled knowledge base + Hive local storage; optional CDN delta under `/knowledge` |
-| Flutter codebase | Single repo; **live ship is web**. Other targets are source-buildable, not store-listed |
+| Flutter codebase | Single repo; **web and iOS App Store are live**. Other targets remain source-buildable |
 
 ### Brand palette
 
@@ -156,7 +157,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/adr/](docs/adr/).
 | Knowledge sync | Shipped | Optional CDN delta under `/knowledge`; bundled KB is the offline baseline |
 | Study tools | Shipped | Outbound links (Scholar, FRED, Archive, OLL, Gutenberg, Fraser, Heritage, World Bank PIP, ...) |
 | Suggest a claim | Shipped | Local queue; curator merge required |
-| Store listing | Not shipped | iOS project is submission-ready; see [docs/APP_STORE_RELEASE.md](docs/APP_STORE_RELEASE.md) and [docs/STORE-SUBMISSION.md](docs/STORE-SUBMISSION.md) |
+| iOS App Store | Shipped | Live on the [App Store](https://apps.apple.com/app/socialism-destroyer/id6849737953) |
 
 See [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for release checklists.
 
